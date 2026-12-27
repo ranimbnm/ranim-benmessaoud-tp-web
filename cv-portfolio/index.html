@@ -1,0 +1,115 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mon Portfolio - Ranim Ben Messaoud</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js"></script>
+</head>
+
+<body>
+
+    <header>
+        <nav>
+            <h2>Mon Portfolio</h2>
+            <ul>
+                <li><a href="#accueil">Accueil</a></li>
+                <li><a href="#formation">Formation</a></li>
+                <li><a href="#competences">Compétences</a></li>
+                <li><a href="#projets">Projets</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <section id="accueil">
+
+         <img src="images/ma-photo.jfif"
+         alt="Photo de Ranim Ben Messaoud"
+         class="profile-photo">
+
+            <h1>Bonjour, je suis Ranim Ben Messaoud</h1>
+            <h2>Étudiante en Business Information Systems</h2>
+            <p>
+                Je suis étudiante en deuxième année BIS à l'ESEN.
+                Je m'intéresse à la programmation, aux bases de données
+                et aux technologies de l'information.
+            </p>
+            <a href="#contact" class="btn">Me contacter</a>
+        </section>
+
+        <section id="formation">
+            <h2>Ma formation</h2>
+            <article>
+                <h3>École Supérieure de l'Économie Numérique</h3>
+                <p>Deuxième année - Business Information Systems (BIS)</p>
+                <p>La Manouba, Tunisie</p>
+            </article>
+        </section>
+
+        <section id="competences">
+            <h2>Mes compétences</h2>
+
+            <article>
+                <h3>Compétences techniques</h3>
+                <ul>
+                    <li>HTML</li>
+                    <li>CSS</li>
+                    <li>JavaScript</li>
+                    <li>Python</li>
+                    <li>Java</li>
+                    <li>SQL</li>
+                </ul>
+            </article>
+
+            <article>
+                <h3>Autres compétences</h3>
+                <ul>
+                    <li>Travail en équipe</li>
+                    <li>Communication</li>
+                    <li>Créativité</li>
+                    <li>Pratique du piano</li>
+                </ul>
+            </article>
+        </section>
+
+        <section id="projets">
+            <h2>Mes projets</h2>
+            <article>
+                <h3>Projets académiques</h3>
+                <p>Réalisation de projets dans le cadre de ma formation en BIS.</p>
+            </article>
+        </section>
+
+        <section id="contact">
+            <h2>Contact</h2>
+
+            <form id="contactForm">
+                <label for="nom">Nom :</label>
+                <input type="text" id="nom" name="nom" required>
+
+                <label for="email">Email :</label>
+                <input type="email" id="email" name="email" required>
+
+                <label for="message">Message :</label>
+                <textarea id="message" name="message" required></textarea>
+
+                <button type="submit">Envoyer</button>
+            </form>
+
+            <p id="formMessage"></p>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 Ranim Ben Messaoud</p>
+    </footer>
+
+
+</body>
+</html>

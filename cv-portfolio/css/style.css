@@ -1,0 +1,272 @@
+
+:root {
+    --pink: #d98da8;
+    --dark-pink: #b96f8c;
+    --light-pink: #fbeef2;
+    --background: #fff9fb;
+    --white: #ffffff;
+    --text: #51434a;
+    --muted: #887780;
+    --border: #f1dce4;
+    --shadow: 0 8px 25px rgba(150, 91, 115, 0.08);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 90px;
+}
+
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: var(--background);
+    color: var(--text);
+    line-height: 1.7;
+}
+
+header {
+    background: var(--white);
+    border-bottom: 1px solid var(--border);
+    padding: 14px 7%;
+}
+
+nav {
+    max-width: 1150px;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+}
+
+nav h2 {
+    color: var(--dark-pink);
+    font-size: 21px;
+    font-weight: 650;
+    white-space: nowrap;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+nav a {
+    text-decoration: none;
+    color: var(--text);
+    font-size: 14px;
+    font-weight: 500;
+    transition: color 0.2s ease;
+}
+
+nav a:hover {
+    color: var(--dark-pink);
+}
+
+section {
+    max-width: 1100px;
+    margin: 65px auto;
+    padding: 0 30px;
+}
+
+section > h2 {
+    color: var(--dark-pink);
+    font-size: 27px;
+    margin-bottom: 25px;
+    font-weight: 650;
+}
+
+section > h2::after {
+    content: "";
+    display: block;
+    width: 42px;
+    height: 3px;
+    background: var(--pink);
+    border-radius: 5px;
+    margin-top: 8px;
+}
+
+#accueil {
+    min-height: 430px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 65px;
+    background: var(--light-pink);
+    max-width: none;
+    margin: 0;
+    padding: 65px 10%;
+}
+
+#accueil article {
+    max-width: 570px;
+}
+
+#accueil h1 {
+    color: var(--dark-pink);
+    font-size: clamp(32px, 5vw, 48px);
+    line-height: 1.2;
+    margin-bottom: 18px;
+}
+
+#accueil p {
+    color: var(--muted);
+    font-size: 16px;
+    margin-bottom: 12px;
+}
+
+.profile-photo {
+    width: 190px;
+    height: 190px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 6px solid var(--white);
+    box-shadow: var(--shadow);
+}
+
+article {
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 13px;
+    padding: 25px;
+    margin-bottom: 18px;
+    box-shadow: var(--shadow);
+}
+
+article h3 {
+    color: var(--dark-pink);
+    font-size: 18px;
+    margin-bottom: 9px;
+}
+
+article p,
+article li {
+    color: var(--muted);
+    font-size: 15px;
+}
+
+article ul {
+    padding-left: 20px;
+}
+
+#competences article {
+    display: inline-block;
+    vertical-align: top;
+    width: calc(50% - 12px);
+    margin-right: 8px;
+}
+
+#projets article {
+    border-left: 4px solid var(--pink);
+}
+
+#contact form {
+    max-width: 650px;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+input,
+textarea {
+    width: 100%;
+    padding: 13px 15px;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    background: var(--white);
+    color: var(--text);
+    font: inherit;
+    outline: none;
+    transition: border-color 0.2s ease;
+}
+
+input:focus,
+textarea:focus {
+    border-color: var(--pink);
+}
+
+textarea {
+    min-height: 130px;
+    resize: vertical;
+}
+
+button {
+    width: fit-content;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 8px;
+    background: var(--pink);
+    color: var(--white);
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s ease;
+}
+
+button:hover {
+    background: var(--dark-pink);
+}
+
+#topButton {
+    position: fixed;
+    right: 25px;
+    bottom: 25px;
+    width: 43px;
+    height: 43px;
+    padding: 0;
+    border-radius: 50%;
+    background: var(--dark-pink);
+    color: white;
+    box-shadow: var(--shadow);
+}
+
+footer {
+    text-align: center;
+    padding: 25px;
+    background: var(--light-pink);
+    color: var(--muted);
+    font-size: 14px;
+    margin-top: 60px;
+}
+
+@media (max-width: 750px) {
+    header {
+        padding: 15px 5%;
+    }
+
+    nav {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    nav ul {
+        justify-content: center;
+        gap: 12px 20px;
+    }
+
+    #accueil {
+        flex-direction: column-reverse;
+        text-align: center;
+        gap: 25px;
+        padding: 45px 7%;
+    }
+
+    #competences article {
+        width: 100%;
+        margin-right: 0;
+    }
+
+    section {
+        margin: 45px auto;
+        padding: 0 20px;
+    }
+}
