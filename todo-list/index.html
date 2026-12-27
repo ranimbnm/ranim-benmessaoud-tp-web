@@ -1,0 +1,53 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Tasks | To-Do List</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <main class="app">
+        <header>
+            <p class="subtitle">ORGANISE TA JOURNÉE</p>
+            <h1>My Tasks<span>.</span></h1>
+            <p class="description">Un petit pas chaque jour vers tes objectifs.</p>
+        </header>
+
+        <section class="task-box">
+
+            <div class="task-info">
+                <h2>Mes tâches</h2>
+                <p id="task-count">0 tâche restante</p>
+            </div>
+
+            <form id="task-form">
+                <input type="text" id="task-input" placeholder="Ajouter une nouvelle tâche..." required>
+                <button type="submit">+</button>
+            </form>
+
+            <div class="filters">
+                <button class="filter active" data-filter="all">Toutes</button>
+                <button class="filter" data-filter="active">En cours</button>
+                <button class="filter" data-filter="completed">Terminées</button>
+            </div>
+
+            <ul id="task-list"></ul>
+
+            <div id="empty-message">
+                <p>Aucune tâche pour le moment.</p>
+                <span>Ajoute ta première tâche !</span>
+            </div>
+
+        </section>
+
+        <footer>
+            <p>Organise ton temps, réalise tes objectifs.</p>
+        </footer>
+    </main>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
