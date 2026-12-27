@@ -1,0 +1,80 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Convertly - Convertisseur</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header>
+        <a href="index.html" class="logo">Convertly<span>.</span></a>
+        <nav>
+            <a href="#home">Accueil</a>
+            <a href="#converter">Convertisseur</a>
+            <a href="#about">À propos</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero" id="home">
+            <p class="subtitle">SIMPLE · RAPIDE · PRÉCIS</p>
+            <h1>Convertissez vos unités <span>facilement.</span></h1>
+            <p>Un outil simple pour convertir les longueurs, les masses et les températures en quelques secondes.</p>
+        </section>
+
+        <section class="converter-section" id="converter">
+            <div class="converter-card">
+                <h2>Convertisseur d'unités</h2>
+                <p class="description">Choisissez une catégorie et entrez votre valeur.</p>
+
+                <label for="category">Catégorie</label>
+                <select id="category">
+                    <option value="length">Longueur</option>
+                    <option value="mass">Masse</option>
+                    <option value="temperature">Température</option>
+                </select>
+
+                <label for="amount">Valeur à convertir</label>
+                <input type="number" id="amount" placeholder="Exemple : 100" step="any">
+
+                <div class="units">
+                    <div>
+                        <label for="fromUnit">De</label>
+                        <select id="fromUnit"></select>
+                    </div>
+
+                    <button type="button" id="swap" aria-label="Inverser les unités">⇄</button>
+
+                    <div>
+                        <label for="toUnit">Vers</label>
+                        <select id="toUnit"></select>
+                    </div>
+                </div>
+
+                <button type="button" id="convertBtn">Convertir</button>
+
+                <div class="result" id="result" aria-live="polite">
+                    <span>Résultat</span>
+                    <h3>0</h3>
+                </div>
+            </div>
+        </section>
+
+        <section class="about" id="about">
+            <h2>À propos de Convertly</h2>
+            <p>Convertly est un outil de conversion qui permet de passer facilement d'une unité à une autre. Il propose trois catégories : longueur, masse et température.</p>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 Convertly. Tous droits réservés.</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
