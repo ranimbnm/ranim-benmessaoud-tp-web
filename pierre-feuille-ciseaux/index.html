@@ -1,0 +1,117 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pink Battle - Pierre Feuille Ciseaux</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header>
+        <a href="index.html" class="logo">Pink Battle<span>.</span></a>
+        <nav>
+            <a href="#game">Jouer</a>
+            <a href="#rules">Règles</a>
+            <a href="#history">Historique</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <p class="subtitle">LE DUEL COMMENCE ICI</p>
+            <h1>Pierre, Feuille <span>ou Ciseaux ?</span></h1>
+            <p>Choisissez votre coup et affrontez l'ordinateur. Le premier à 5 points remporte la partie !</p>
+        </section>
+
+        <section class="game-section" id="game">
+
+            <div class="scoreboard">
+                <div class="score">
+                    <span>VOUS</span>
+                    <h2 id="playerScore">0</h2>
+                </div>
+
+                <div class="score-divider">VS</div>
+
+                <div class="score">
+                    <span>ORDINATEUR</span>
+                    <h2 id="computerScore">0</h2>
+                </div>
+            </div>
+
+            <div class="game-card">
+                <h2>Faites votre choix !</h2>
+                <p class="game-description">Sélectionnez une option pour commencer.</p>
+
+                <div class="choices">
+                    <button class="choice" data-choice="rock">
+                        <span>✊</span>
+                        <small>Pierre</small>
+                    </button>
+
+                    <button class="choice" data-choice="paper">
+                        <span>✋</span>
+                        <small>Feuille</small>
+                    </button>
+
+                    <button class="choice" data-choice="scissors">
+                        <span>✌️</span>
+                        <small>Ciseaux</small>
+                    </button>
+                </div>
+
+                <div class="battle-result" id="battleResult">
+                    <p>Votre choix : <span id="playerChoice">-</span></p>
+                    <p>Choix de l'ordinateur : <span id="computerChoice">-</span></p>
+                    <h3 id="resultMessage">À vous de jouer !</h3>
+                </div>
+
+                <p class="round-info" id="roundInfo">Premier à 5 points</p>
+
+                <button id="resetBtn">Réinitialiser la partie</button>
+            </div>
+        </section>
+
+        <section class="history-section" id="history">
+            <h2>Historique des manches</h2>
+            <div id="historyList">
+                <p class="empty-history">Aucune manche jouée pour le moment.</p>
+            </div>
+        </section>
+
+        <section class="rules-section" id="rules">
+            <h2>Comment jouer ?</h2>
+
+            <div class="rules">
+                <div>
+                    <span>✊</span>
+                    <h3>Pierre</h3>
+                    <p>La pierre bat les ciseaux.</p>
+                </div>
+
+                <div>
+                    <span>✋</span>
+                    <h3>Feuille</h3>
+                    <p>La feuille bat la pierre.</p>
+                </div>
+
+                <div>
+                    <span>✌️</span>
+                    <h3>Ciseaux</h3>
+                    <p>Les ciseaux battent la feuille.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 Pink Battle. Tous droits réservés.</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
